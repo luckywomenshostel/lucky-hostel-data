@@ -9,7 +9,7 @@
    "rentMonth": 4000,
    "rentOffer": 3500,
    "offerUntil": "2027-03-31",
-   "rentDay": 0,
+   "rentDay": 250,
    "busy": []
   }
  ]
