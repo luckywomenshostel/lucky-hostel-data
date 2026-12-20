@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T14:34:23.696Z",
+ "updated": "2026-12-20T17:39:05.883Z",
  "rooms": [
   {
    "name": "All beds",
-   "beds": 5,
-   "free": 5,
+   "beds": 20,
+   "free": 20,
    "pending": 0,
    "rentMonth": 4000,
    "rentOffer": 3500,
